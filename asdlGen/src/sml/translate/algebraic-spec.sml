@@ -56,8 +56,8 @@ functor mkAlgebraicSpec(structure Ty : ALGEBRAIC_TYPE_DECL
 	  
 	val rd_name = mk_name "read"
 	val wr_name = mk_name "write"
-	val arg_id     = VarId.fromString "x"
-	val stream_id  = VarId.fromString "s"
+	val arg_id     = VarId.fromString "x_"
+	val stream_id  = VarId.fromString "s_"
 	val wr_tag_name = std_pkl "write_tag"
 	val rd_tag_name = std_pkl "read_tag"
 
