@@ -25,6 +25,10 @@ functor mkAlgolSpec(structure Ty : ALGOL_TYPE_DECL) =
     structure Ty = Ty
     open Ty.Ast
     open StmtExp
+    val cfg = Params.empty
+    val (cfg,mono_types)  =  Params.declareBool cfg
+      {name="mono_types",flag=NONE,default=false}
+      
     fun mk_name s  =
       (VarId.prefixBase (s^"_")) o VarId.fromPath o TypeId.toPath
       
