@@ -1,4 +1,5 @@
-#!/bin/sh
+#! /bin/sh
+# Generated automatically from sml-batch.in by configure.
 cmpath=$1
 shift
 cmfile=sources-$$.cm
@@ -6,7 +7,7 @@ cat > ${cmfile} <<EOF
 Group  is
 $@
 EOF
-sml <<EOF
+sml-cm <<EOF
 val path = String.tokens (fn x => x = #":") "${cmpath}";
 CM.set_path (SOME (path@(CM.set_path NONE)));
 ((CM.make' ("${cmfile}") handle _ => OS.Process.exit OS.Process.failure);
