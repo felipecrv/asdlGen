@@ -78,8 +78,7 @@ structure UnixBuildParams =
       let
 	fun cif (true,x,xs) = x^xs
 	  | cif (false,x,xs) = xs
-      in
-	"a="^cif(r,"r",cif(w,"w",cif(x,"x","")))
+      in "a="^cif(r,"r",cif(w,"w",cif(x,"x","")))
       end
 
   end
